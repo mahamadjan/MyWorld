@@ -1,0 +1,58 @@
+.bottom-nav {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-bottom: env(safe-area-inset-bottom, 16px);
+  z-index: 100;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: var(--color-text-muted);
+  gap: 4px;
+  transition: all 0.2s ease;
+  flex: 1;
+}
+
+.nav-item span {
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.nav-item.active {
+  color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+.camera-btn {
+  position: relative;
+  top: -20px;
+}
+
+.camera-icon-wrapper {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
+  border: 3px solid var(--color-bg);
+  transition: transform 0.2s ease;
+}
+
+.camera-btn.active .camera-icon-wrapper {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.6);
+}

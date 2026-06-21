@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>body { margin: 0; overflow: hidden; background: transparent; }</style>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+</head>
+<body>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+const renderer = new THREE.WebGLRenderer({ alpha: true, preserveDrawingBuffer: true, antialias: true });
+renderer.setSize(256, 256);
+renderer.setClearColor(0x000000, 0); // Transparent background
+document.body.appendChild(renderer.domElement);
+
+const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 1000);
+const scene = new THREE.Scene();
+
+// Studio Lighting
+scene.add(new THREE.AmbientLight(0xffffff, 2.0));
+const dirLight = new THREE.DirectionalLight(0xffffff, 3.0);
+dirLight.position.set(10, 20, 10);
+scene.add(dirLight);
+const fillLight = new THREE.DirectionalLight(0xffffff, 1.5);
+fillLight.position.set(-10, 0, -10);
+scene.add(fillLight);
+
+const loader = new GLTFLoader();
+
+window.renderModel = async (url) => {
+    return new Promise((resolve, reject) => {
+        loader.load(url, (gltf) => {
+            // Remove previous model if exists
+            while(scene.children.length > 3) { // keep lights
+                scene.remove(scene.children[scene.children.length - 1]);
+            }
+            
+            const model = gltf.scene;
+            
+            // Auto-center and scale
+            const box = new THREE.Box3().setFromObject(model);
+            const size = box.getSize(new THREE.Vector3()).length();
+            const center = box.getCenter(new THREE.Vector3());
+            
+            model.position.x += (model.position.x - center.x);
+            model.position.y += (model.position.y - center.y);
+            model.position.z += (model.position.z - center.z);
+            
+            // Set camera distance based on object size
+            camera.position.copy(center);
+            camera.position.x += size * 0.8;
+            camera.position.y += size * 0.5;
+            camera.position.z += size * 0.8;
+            camera.lookAt(center);
+            
+            scene.add(model);
+            
+            // Render a few frames to ensure textures are loaded
+            let frames = 0;
+            const renderLoop = () => {
+                renderer.render(scene, camera);
+                frames++;
+                if (frames < 5) {
+                    requestAnimationFrame(renderLoop);
+                } else {
+                    resolve(renderer.domElement.toDataURL('image/png'));
+                }
+            };
+            renderLoop();
+        }, undefined, reject);
+    });
+};
+window.studioReady = true;
+</script>
+</body>
+</html>

@@ -1,0 +1,680 @@
+    {
+      id: 'garden_bush_with_flowers',
+      name: 'Bush with Flowers',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Bush with Flowers.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Bush with Flowers.png'
+    },
+    {
+      id: 'garden_bush',
+      name: 'Bush',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Bush.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Bush.png'
+    },
+    {
+      id: 'garden_clover_u5sogbfiut',
+      name: 'Clover-u5SOgBFiut',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Clover-u5SOgBFiut.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Clover-u5SOgBFiut.png'
+    },
+    {
+      id: 'garden_clover',
+      name: 'Clover',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Clover.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Clover.png'
+    },
+    {
+      id: 'garden_dead_tree_cd4edbpsgm',
+      name: 'Dead Tree-CD4edbPSGm',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Dead Tree-CD4edbPSGm.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Dead Tree-CD4edbPSGm.png'
+    },
+    {
+      id: 'garden_dead_tree_mcd2zyqyww',
+      name: 'Dead Tree-Mcd2zYqyww',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Dead Tree-Mcd2zYqyww.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Dead Tree-Mcd2zYqyww.png'
+    },
+    {
+      id: 'garden_dead_tree_mlmk5488ou',
+      name: 'Dead Tree-MlmK5488ou',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Dead Tree-MlmK5488ou.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Dead Tree-MlmK5488ou.png'
+    },
+    {
+      id: 'garden_dead_tree_n8fhmgmldd',
+      name: 'Dead Tree-n8FhMgMldD',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Dead Tree-n8FhMgMldD.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Dead Tree-n8FhMgMldD.png'
+    },
+    {
+      id: 'garden_dead_tree',
+      name: 'Dead Tree',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Dead Tree.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Dead Tree.png'
+    },
+    {
+      id: 'garden_fern',
+      name: 'Fern',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Fern.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Fern.png'
+    },
+    {
+      id: 'garden_flower_group_lqtljn6wg2',
+      name: 'Flower Group-LqTljN6Wg2',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Flower Group-LqTljN6Wg2.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Flower Group-LqTljN6Wg2.png'
+    },
+    {
+      id: 'garden_flower_group',
+      name: 'Flower Group',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Flower Group.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Flower Group.png'
+    },
+    {
+      id: 'garden_flower_petal_eve0j49ux9',
+      name: 'Flower Petal-eVE0j49ux9',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Flower Petal-eVE0j49ux9.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Flower Petal-eVE0j49ux9.png'
+    },
+    {
+      id: 'garden_flower_petal_lqvxg9obou',
+      name: 'Flower Petal-LqvxG9OBOU',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Flower Petal-LqvxG9OBOU.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Flower Petal-LqvxG9OBOU.png'
+    },
+    {
+      id: 'garden_flower_petal_niubuejdvm',
+      name: 'Flower Petal-niuBUEJdvM',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Flower Petal-niuBUEJdvM.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Flower Petal-niuBUEJdvM.png'
+    },
+    {
+      id: 'garden_flower_petal_tzg4jcqyws',
+      name: 'Flower Petal-tzG4JcqYWs',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Flower Petal-tzG4JcqYWs.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Flower Petal-tzG4JcqYWs.png'
+    },
+    {
+      id: 'garden_flower_petal',
+      name: 'Flower Petal',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Flower Petal.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Flower Petal.png'
+    },
+    {
+      id: 'garden_flower_single_gvfho0roi3',
+      name: 'Flower Single-GvfHo0roi3',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Flower Single-GvfHo0roi3.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Flower Single-GvfHo0roi3.png'
+    },
+    {
+      id: 'garden_flower_single',
+      name: 'Flower Single',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Flower Single.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Flower Single.png'
+    },
+    {
+      id: 'garden_grass_wispy_msr9zx66vu',
+      name: 'Grass Wispy-Msr9zx66VU',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Grass Wispy-Msr9zx66VU.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Grass Wispy-Msr9zx66VU.png'
+    },
+    {
+      id: 'garden_grass_wispy',
+      name: 'Grass Wispy',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Grass Wispy.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Grass Wispy.png'
+    },
+    {
+      id: 'garden_grass',
+      name: 'Grass',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Grass.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Grass.png'
+    },
+    {
+      id: 'garden_mushroom_laetiporus',
+      name: 'Mushroom Laetiporus',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Mushroom Laetiporus.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Mushroom Laetiporus.png'
+    },
+    {
+      id: 'garden_mushroom',
+      name: 'Mushroom',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Mushroom.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Mushroom.png'
+    },
+    {
+      id: 'garden_pebble_round_icvsn3lmvy',
+      name: 'Pebble Round-icVsN3lmVy',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Pebble Round-icVsN3lmVy.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Pebble Round-icVsN3lmVy.png'
+    },
+    {
+      id: 'garden_pebble_round_kamfq1ujuy',
+      name: 'Pebble Round-kAMfq1uJUY',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Pebble Round-kAMfq1uJUY.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Pebble Round-kAMfq1uJUY.png'
+    },
+    {
+      id: 'garden_pebble_round_kytj6jnxh2',
+      name: 'Pebble Round-KYtJ6JNXh2',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Pebble Round-KYtJ6JNXh2.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Pebble Round-KYtJ6JNXh2.png'
+    },
+    {
+      id: 'garden_pebble_round_nmf8lhosbm',
+      name: 'Pebble Round-nMf8LHOsbM',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Pebble Round-nMf8LHOsbM.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Pebble Round-nMf8LHOsbM.png'
+    },
+    {
+      id: 'garden_pebble_round',
+      name: 'Pebble Round',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Pebble Round.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Pebble Round.png'
+    },
+    {
+      id: 'garden_pebble_square_2ytlzwgswp',
+      name: 'Pebble Square-2YtLzwgsWp',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Pebble Square-2YtLzwgsWp.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Pebble Square-2YtLzwgsWp.png'
+    },
+    {
+      id: 'garden_pebble_square_6jux57slhe',
+      name: 'Pebble Square-6juX57sLHe',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Pebble Square-6juX57sLHe.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Pebble Square-6juX57sLHe.png'
+    },
+    {
+      id: 'garden_pebble_square_l5xiyqj1od',
+      name: 'Pebble Square-l5XiYQj1oD',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Pebble Square-l5XiYQj1oD.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Pebble Square-l5XiYQj1oD.png'
+    },
+    {
+      id: 'garden_pebble_square_mm4rmgwno8',
+      name: 'Pebble Square-Mm4RMgwNO8',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Pebble Square-Mm4RMgwNO8.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Pebble Square-Mm4RMgwNO8.png'
+    },
+    {
+      id: 'garden_pebble_square_s71l3q1nxn',
+      name: 'Pebble Square-s71L3q1nXN',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Pebble Square-s71L3q1nXN.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Pebble Square-s71L3q1nXN.png'
+    },
+    {
+      id: 'garden_pebble_square',
+      name: 'Pebble Square',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Pebble Square.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Pebble Square.png'
+    },
+    {
+      id: 'garden_pine_699sfulcn2',
+      name: 'Pine-699sFuLCN2',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Pine-699sFuLCN2.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Pine-699sFuLCN2.png'
+    },
+    {
+      id: 'garden_pine_79gmllnweb',
+      name: 'Pine-79gmlLnweB',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Pine-79gmlLnweB.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Pine-79gmlLnweB.png'
+    },
+    {
+      id: 'garden_pine_rfnxjv0rqa',
+      name: 'Pine-rfnxJv0Rqa',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Pine-rfnxJv0Rqa.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Pine-rfnxJv0Rqa.png'
+    },
+    {
+      id: 'garden_pine_zt62gcekxz',
+      name: 'Pine-Zt62gceKXZ',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Pine-Zt62gceKXZ.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Pine-Zt62gceKXZ.png'
+    },
+    {
+      id: 'garden_pine',
+      name: 'Pine',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Pine.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Pine.png'
+    },
+    {
+      id: 'garden_plant_big_mbhbp7jrti',
+      name: 'Plant Big-MbhbP7JrTI',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Plant Big-MbhbP7JrTI.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Plant Big-MbhbP7JrTI.png'
+    },
+    {
+      id: 'garden_plant_big',
+      name: 'Plant Big',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Plant Big.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Plant Big.png'
+    },
+    {
+      id: 'garden_plant_xh5gnlqxaz',
+      name: 'Plant-xH5gNlQxAZ',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Plant-xH5gNlQxAZ.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Plant-xH5gNlQxAZ.png'
+    },
+    {
+      id: 'garden_plant',
+      name: 'Plant',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Plant.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Plant.png'
+    },
+    {
+      id: 'garden_rock_medium_jqxf95498b',
+      name: 'Rock Medium-JQxF95498B',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Rock Medium-JQxF95498B.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Rock Medium-JQxF95498B.png'
+    },
+    {
+      id: 'garden_rock_medium_s1oj3bbzqc',
+      name: 'Rock Medium-s1OJ3bBzqc',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Rock Medium-s1OJ3bBzqc.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Rock Medium-s1OJ3bBzqc.png'
+    },
+    {
+      id: 'garden_rock_medium',
+      name: 'Rock Medium',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Rock Medium.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Rock Medium.png'
+    },
+    {
+      id: 'garden_rock_path_round_small_gmttpoefkt',
+      name: 'Rock Path Round Small-GMttpOEFKT',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Rock Path Round Small-GMttpOEFKT.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Rock Path Round Small-GMttpOEFKT.png'
+    },
+    {
+      id: 'garden_rock_path_round_small_yhedadj5i0',
+      name: 'Rock Path Round Small-yHEdadj5I0',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Rock Path Round Small-yHEdadj5I0.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Rock Path Round Small-yHEdadj5I0.png'
+    },
+    {
+      id: 'garden_rock_path_round_small',
+      name: 'Rock Path Round Small',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Rock Path Round Small.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Rock Path Round Small.png'
+    },
+    {
+      id: 'garden_rock_path_round_thin',
+      name: 'Rock Path Round Thin',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Rock Path Round Thin.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Rock Path Round Thin.png'
+    },
+    {
+      id: 'garden_rock_path_round_wide',
+      name: 'Rock Path Round Wide',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Rock Path Round Wide.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Rock Path Round Wide.png'
+    },
+    {
+      id: 'garden_rock_path_square_smal_ci9xbpvijv',
+      name: 'Rock Path Square Smal-cI9XBpVijV',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Rock Path Square Smal-cI9XBpVijV.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Rock Path Square Smal-cI9XBpVijV.png'
+    },
+    {
+      id: 'garden_rock_path_square_smal_w4tkzmjjcw',
+      name: 'Rock Path Square Smal-w4TKZMjjcw',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Rock Path Square Smal-w4TKZMjjcw.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Rock Path Square Smal-w4TKZMjjcw.png'
+    },
+    {
+      id: 'garden_rock_path_square_smal',
+      name: 'Rock Path Square Smal',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Rock Path Square Smal.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Rock Path Square Smal.png'
+    },
+    {
+      id: 'garden_rock_path_square_thin',
+      name: 'Rock Path Square Thin',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Rock Path Square Thin.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Rock Path Square Thin.png'
+    },
+    {
+      id: 'garden_rock_path_square_wide',
+      name: 'Rock Path Square Wide',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Rock Path Square Wide.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Rock Path Square Wide.png'
+    },
+    {
+      id: 'garden_tall_grass',
+      name: 'Tall Grass',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Tall Grass.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Tall Grass.png'
+    },
+    {
+      id: 'garden_tree_avoxahrpwe',
+      name: 'Tree-aVOxaHRPWe',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Tree-aVOxaHRPWe.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Tree-aVOxaHRPWe.png'
+    },
+    {
+      id: 'garden_tree_qvoop92wmg',
+      name: 'Tree-QVOop92WmG',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Tree-QVOop92WmG.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Tree-QVOop92WmG.png'
+    },
+    {
+      id: 'garden_tree_qztx0ahhcy',
+      name: 'Tree-qZtx0AHhcy',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Tree-qZtx0AHhcy.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Tree-qZtx0AHhcy.png'
+    },
+    {
+      id: 'garden_tree_t9kbsfydxz',
+      name: 'Tree-t9KbsfYdXz',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Tree-t9KbsfYdXz.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Tree-t9KbsfYdXz.png'
+    },
+    {
+      id: 'garden_tree',
+      name: 'Tree',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Tree.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Tree.png'
+    },
+    {
+      id: 'garden_twisted_tree_7pdbpelkqr',
+      name: 'Twisted Tree-7PDBpElkQr',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Twisted Tree-7PDBpElkQr.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Twisted Tree-7PDBpElkQr.png'
+    },
+    {
+      id: 'garden_twisted_tree_8orakn9m0x',
+      name: 'Twisted Tree-8oraKn9m0x',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Twisted Tree-8oraKn9m0x.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Twisted Tree-8oraKn9m0x.png'
+    },
+    {
+      id: 'garden_twisted_tree_9awlx82xuf',
+      name: 'Twisted Tree-9aWlx82xUf',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Twisted Tree-9aWlx82xUf.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Twisted Tree-9aWlx82xUf.png'
+    },
+    {
+      id: 'garden_twisted_tree_gvtsmmuzv7',
+      name: 'Twisted Tree-GVTsMmuzv7',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Twisted Tree-GVTsMmuzv7.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Twisted Tree-GVTsMmuzv7.png'
+    },
+    {
+      id: 'garden_twisted_tree',
+      name: 'Twisted Tree',
+      category: 'nature',
+      type: 'nature',
+      cost: 10,
+      modelUrl: '/garden1/Twisted Tree.glb',
+      scale: 1.0,
+      thumbnail: '/garden1/image1/Twisted Tree.png'
+    }
